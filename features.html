@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Phosphor features: live TV from your Jellyfin library</title><meta name="description" content="Everything Phosphor does: a real program guide, channels and blocks, commercial breaks and promos, weather, music stations and more, all from the shows and movies on your own Jellyfin server."><link rel="stylesheet" href="style.css?v=3"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Phosphor features: live TV from your Jellyfin library</title><meta name="description" content="Everything Phosphor does: a real program guide, channels and blocks, commercial breaks and promos, weather, music stations and more, all from the shows and movies on your own Jellyfin server."><link rel="stylesheet" href="style.css?v=4"></head><body>
 <div class="page">
   <div class="mast">
     <a href="./"><img src="logo_web.png" alt="Phosphor"></a>
@@ -11,7 +11,7 @@
   <div class="cols inner">
     <div>
       <div class="navbox"><div class="hd navy">Get Phosphor</div><ul><li><a href="download.html#roku">Roku app</a></li><li><a href="download.html#plugin">Jellyfin plugin</a></li><li><a href="support.html">Getting help</a></li></ul></div>
-      <div class="navbox"><div class="hd">On the TV</div><ul><li><a href="features.html#guide">Program guide</a></li><li><a href="features.html#channels">Channels</a></li><li><a href="features.html#breaks">Commercial breaks</a></li><li><a href="features.html#promos">Promos</a></li><li><a href="features.html#onscreen">On screen</a></li><li><a href="features.html#weather">Weather channel</a></li><li><a href="features.html#music">Music stations</a></li></ul></div>
+      <div class="navbox"><div class="hd">On the TV</div><ul><li><a href="features.html#guide">Program guide</a></li><li><a href="features.html#channels">Channels</a></li><li><a href="features.html#nights">Shows like they aired</a></li><li><a href="features.html#breaks">Commercial breaks</a></li><li><a href="features.html#promos">Promos</a></li><li><a href="features.html#onscreen">On screen</a></li><li><a href="features.html#weather">Weather channel</a></li><li><a href="features.html#music">Music stations</a></li></ul></div>
       <div class="navbox"><div class="hd">Setting up</div><ul><li><a href="features.html#setup">The setup page</a></li><li><a href="features.html#build">Build a channel</a></li><li><a href="features.html#home">Around the house</a></li></ul></div>
       <div class="navbox"><div class="hd">Help</div><ul><li><a href="support.html">Common questions</a></li><li><a href="mailto:phosphorplugin@proton.me">Contact us</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
     </div>
@@ -22,27 +22,35 @@
 <div class="eyebrow">Features</div>
 <h1>Real TV, from your own library</h1>
 <p class="lead">Phosphor turns the shows and movies on your Jellyfin server into channels that are always on, with a guide to flip through, commercial breaks, promos for what's coming up, and a weather channel. You set everything up from your computer, and every Roku in the house plays the same thing at the same moment.</p>
-<div class="jump"><a href="#guide">Guide</a><a href="#channels">Channels</a><a href="#breaks">Breaks</a><a href="#promos">Promos</a><a href="#onscreen">On screen</a><a href="#weather">Weather</a><a href="#music">Music</a><a href="#setup">Setup</a><a href="#build">Build a channel</a><a href="#home">Around the house</a></div>
+<div class="jump"><a href="#guide">Guide</a><a href="#channels">Channels</a><a href="#nights">Like they aired</a><a href="#breaks">Breaks</a><a href="#promos">Promos</a><a href="#onscreen">On screen</a><a href="#weather">Weather</a><a href="#music">Music</a><a href="#setup">Setup</a><a href="#build">Build a channel</a><a href="#home">Around the house</a></div>
 </section>
 
 <div class="feat sect" id="guide"><img class="shot" src="shots/guide.jpg" alt="The Phosphor program guide, with Night of the Living Dead highlighted and the channel playing in the corner" loading="lazy"><div>
 <div class="eyebrow">The guide</div><h2>Channel surf like it's 1999</h2>
 <p>A full program guide with channel logos, a clock, and the channel you're on playing in the corner. Highlight anything to see what it is, how much is left, and its rating.</p>
-<ul><li>Shows are already in progress when you tune in, just like real TV.</li><li>Look up to two days ahead.</li><li>Mark favorite channels, sort them into categories, and set reminders for one airing or every airing.</li><li>Posters, pictures and descriptions come from Jellyfin, or you can pick your own.</li></ul></div></div>
+<ul><li>Shows are already in progress when you tune in, just like real TV.</li><li>Look up to two days ahead.</li><li>New episodes, season premieres and finales are marked in the guide.</li><li>Mark favorite channels, sort them into categories, and set reminders for one airing or every airing.</li><li>Posters, pictures and descriptions come from Jellyfin, or you can pick your own.</li></ul></div></div>
 
 <div class="feat flip sect" id="channels"><img class="shot" src="shots/setup-schedule.jpg" alt="A channel's week of blocks on the setup page" loading="lazy"><div>
 <div class="eyebrow">Channels</div><h2>Channels that run themselves</h2>
 <p>Make a channel from shows, movies, genres or collections, and Phosphor keeps it on the air around the clock. Pick one of these ways to schedule it:</p>
-<ul><li><strong>Blocks:</strong> morning cartoons, afternoon reruns, prime time, a Friday night lineup, Saturday movie night.</li><li><strong>New episodes weekly:</strong> each show gets its night, with the occasional rerun.</li><li><strong>Rotation:</strong> shows come and go like seasons. When one finishes, the next one takes its spot.</li><li><strong>Marathons and specials:</strong> a week of one series, or a holiday night, dropped into the regular schedule.</li><li><strong>Up to four different weeks</strong> that take turns, so the schedule doesn't repeat every seven days.</li></ul></div></div>
+<ul><li><strong>Blocks:</strong> morning cartoons, afternoon reruns, prime time, a Friday night lineup, Saturday movie night.</li><li><strong>Like they first aired:</strong> each show on the night it first aired, season after season. <a href="#nights">More below.</a></li><li><strong>New episodes weekly:</strong> each show gets its night, with the occasional rerun.</li><li><strong>Rotation:</strong> shows come and go like seasons. When one finishes, the next one takes its spot.</li><li><strong>Marathons and specials:</strong> a week of one series, or a holiday night, dropped into the regular schedule.</li><li><strong>Up to four different weeks</strong> that take turns, so the schedule doesn't repeat every seven days.</li></ul></div></div>
 
-<div class="feat sect" id="breaks"><img class="shot" src="shots/promo-pair.jpg" alt="A double feature promo in a commercial break" loading="lazy"><div>
+<section class="sect" id="nights"><h2>Shows on the nights they first aired <span class="newtag">NEW</span></h2><p class="c">Phosphor reads every episode's original air date from Jellyfin and puts each show back on its night, at about its old time. New episodes come out once a week, the way they first did, with reruns in the weeks it was off, summer reruns, and the next season in the fall. Turn it on with one click when you auto-fill a channel's week.</p>
+<div class="gal two">
+<figure><img class="shot" src="shots/nights-calendar.jpg" alt="The season calendar: each show's TV year, week by week, with premieres, finales, rerun weeks and a Halloween episode, and the shows that move nights next fall" loading="lazy"><figcaption><b>The season calendar.</b> Every show's TV year at a glance: new weeks, reruns, premieres, finales, and which shows move to a new night next fall.</figcaption></figure>
+<figure><img class="shot" src="shots/autobuild-networks.jpg" alt="Classic networks in Autobuild: a card for each network, with its shows and its week" loading="lazy"><figcaption><b>Classic networks.</b> Autobuild can make a channel for each network your shows first aired on, with that network's real week.</figcaption></figure>
+</div>
+<ul class="c"><li><strong>Comedies at 8, dramas at 9 or 10,</strong> family shows early on Sundays, and grown-up shows late.</li><li><strong>Kids' shows</strong> on Saturday mornings and after school, and Japanese shows in an after-school anime block.</li><li><strong>Holiday episodes on their holiday.</strong> A Christmas episode waits for Christmas week, on any channel.</li><li><strong>Join in progress.</strong> Every show starts at season 1, right where it would be this week of its TV year.</li><li><strong>Your pace.</strong> Like it aired, faster with no summers, or a new episode every week.</li></ul>
+</section>
+
+<div class="feat flip sect" id="breaks"><img class="shot" src="shots/promo-pair.jpg" alt="A double feature promo in a commercial break" loading="lazy"><div>
 <div class="eyebrow">Breaks</div><h2>Commercials, bumpers and station IDs</h2>
 <p>Upload your own old commercials and Phosphor fills the time between shows with them, so the next show starts right on the hour or half hour.</p>
 <p>Have your own station clips, like a real channel? Upload those too, and Phosphor plays each kind in its place:</p>
 <ul><li><strong>Station IDs</strong> at the top of the hour.</li><li><strong>Bumpers</strong> going into and coming out of a break ("We'll be right back").</li><li><strong>Movie intros</strong>, like a "Feature Presentation" opener before each movie.</li><li><strong>Block intros</strong> that open a lineup, like Saturday morning cartoons.</li></ul>
 <p>No station clips? Phosphor shows simple title cards for station IDs and intros instead. Leave the breaks on automatic or build each one yourself, play commercials from the same decade as the show, and keep square (4:3) shows with square commercials.</p></div></div>
 
-<section class="sect" id="promos"><h2>Promos it makes for you</h2><p class="c">Phosphor makes short promos from your own schedule and pictures and plays them in the breaks: what's on tonight, a highlight later in the week, a marathon coming up, or what's on another channel right now. Episode names, premieres and finales are filled in for you.</p>
+<section class="sect" id="promos"><h2>Promos it makes for you</h2><p class="c">Phosphor makes short promos from your own schedule and pictures and plays them in the breaks: what's on tonight, a highlight later in the week, a marathon coming up, or what's on another channel right now. Episode names, season premieres, finales and holiday episodes are filled in for you.</p>
 <div class="gal">
 <figure><img class="shot" src="shots/promo-night.jpg" alt="A promo showing four movies side by side, with their start times" loading="lazy"><figcaption><b>The whole night.</b> Every show in tonight's block, with start times lighting up one by one.</figcaption></figure>
 <figure><img class="shot" src="shots/promo-roll.jpg" alt="A promo showing one movie of the night full screen, with its start time" loading="lazy"><figcaption><b>One after another.</b> Each show gets its moment, then the whole night together.</figcaption></figure>
@@ -71,7 +79,7 @@
 <div class="feat sect" id="setup"><img class="shot" src="shots/setup-promos.jpg" alt="The Phosphor setup page, showing a channel's promo settings with a preview" loading="lazy"><div>
 <div class="eyebrow">Setup</div><h2>Set it up from your computer</h2>
 <p>The Phosphor plugin adds a setup page to your Jellyfin server. Every option starts with a sensible setting, and you can see the result before it reaches your TVs.</p>
-<ul><li><strong>Autobuild</strong> makes a whole lineup in one click: sitcoms, dramas, cartoons, movies by decade.</li><li>Set up a channel step by step, with a preview of what will air.</li><li>See the guide, the weather and every promo right on the page.</li><li>Save all your settings to one file, and bring them back later.</li></ul></div></div>
+<ul><li><strong>Autobuild</strong> makes a whole lineup in one click: sitcoms, dramas, cartoons, movies by decade, and a channel for each network your shows first aired on.</li><li>Set up a channel step by step, with a preview of what will air.</li><li>See the guide, the weather and every promo right on the page.</li><li>Save all your settings to one file, and bring them back later.</li></ul></div></div>
 
 <section class="sect" id="build"><h2>Build a channel, step by step</h2><p class="c">Each channel has eight tabs, in order: what it is, what it plays, when it plays it, what's on screen, what's in the breaks, its promos, its pictures, and a final check. Every step starts with a sensible setting, so you only change what you want to.</p>
 <div class="gal">
@@ -82,7 +90,7 @@
 <figure><img class="shot" src="shots/step-breaks.jpg" alt="The Breaks tab, with commercial and intro settings" loading="lazy"><figcaption><b>5. Breaks.</b> Commercials fill the gaps on their own. Match them to the show's decade, or build each break yourself.</figcaption></figure>
 <figure><img class="shot" src="shots/step-promos.jpg" alt="The Promos tab, playing a whole-night promo with the list of promos coming up" loading="lazy"><figcaption><b>6. Promos.</b> Choose which promos to make and how often, and watch them play right on the page.</figcaption></figure>
 <figure><img class="shot" src="shots/step-artwork.jpg" alt="The Artwork tab, with the channel logo and a picture for each movie" loading="lazy"><figcaption><b>7. Artwork.</b> Choose the logo and the picture the guide shows for each title, or upload your own.</figcaption></figure>
-<figure><img class="shot" src="shots/step-comingup.jpg" alt="The Coming up tab, with a summary of the channel and the next six hours" loading="lazy"><figcaption><b>8. Coming up.</b> A summary of the whole channel, and a list of everything that will air in the next six hours.</figcaption></figure>
+<figure><img class="shot" src="shots/step-comingup.jpg" alt="The Coming up tab, with a summary of the channel and the next six hours" loading="lazy"><figcaption><b>8. Coming up.</b> Everything that will air in the next six hours, a summary of the whole channel, and the season calendar.</figcaption></figure>
 </div></section>
 
 <section class="sect" id="home"><h2>Around the house</h2><p class="c">Made for the whole family and every TV.</p>

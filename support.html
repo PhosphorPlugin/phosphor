@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Phosphor Support</title><link rel="stylesheet" href="style.css?v=3"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Phosphor Support</title><link rel="stylesheet" href="style.css?v=4"></head><body>
 <div class="page">
   <div class="mast">
     <a href="./"><img src="logo_web.png" alt="Phosphor"></a>
@@ -11,7 +11,7 @@
   <div class="cols inner">
     <div>
       <div class="navbox"><div class="hd navy">Get Phosphor</div><ul><li><a href="download.html#roku">Roku app</a></li><li><a href="download.html#plugin">Jellyfin plugin</a></li><li class="here"><a href="support.html">Getting help</a></li></ul></div>
-      <div class="navbox"><div class="hd">On the TV</div><ul><li><a href="features.html#guide">Program guide</a></li><li><a href="features.html#channels">Channels</a></li><li><a href="features.html#breaks">Commercial breaks</a></li><li><a href="features.html#promos">Promos</a></li><li><a href="features.html#onscreen">On screen</a></li><li><a href="features.html#weather">Weather channel</a></li><li><a href="features.html#music">Music stations</a></li></ul></div>
+      <div class="navbox"><div class="hd">On the TV</div><ul><li><a href="features.html#guide">Program guide</a></li><li><a href="features.html#channels">Channels</a></li><li><a href="features.html#nights">Shows like they aired</a></li><li><a href="features.html#breaks">Commercial breaks</a></li><li><a href="features.html#promos">Promos</a></li><li><a href="features.html#onscreen">On screen</a></li><li><a href="features.html#weather">Weather channel</a></li><li><a href="features.html#music">Music stations</a></li></ul></div>
       <div class="navbox"><div class="hd">Setting up</div><ul><li><a href="features.html#setup">The setup page</a></li><li><a href="features.html#build">Build a channel</a></li><li><a href="features.html#home">Around the house</a></li></ul></div>
       <div class="navbox"><div class="hd">Help</div><ul><li class="here"><a href="support.html">Common questions</a></li><li><a href="mailto:phosphorplugin@proton.me">Contact us</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
     </div>
@@ -38,6 +38,14 @@
 <p>No. Nothing you see on Phosphor changes your watch history or your "Continue watching" list in Jellyfin.</p>
 <h3>The weather channel is empty</h3>
 <p>Pick your location on the <strong>Weather</strong> tab of the setup page. Weather works for locations in the United States only.</p>
+
+<h2>Shows on the nights they first aired</h2>
+<h3>A show isn't on its night, or isn't on a network channel</h3>
+<p>Phosphor uses each episode's original air date and the show's network from Jellyfin. If those are missing, the show plays in the channel's regular mix instead. In Jellyfin, open the show, choose <strong>Refresh metadata</strong>, and pick <strong>Replace all metadata</strong>. Then run Auto-fill or Autobuild again.</p>
+<h3>Why isn't my show on yet?</h3>
+<p>Every show joins its TV year where it would be this week. A show that first aired in January waits for its January premiere, and the regular mix plays in its time until then. The <strong>Season calendar</strong> on a channel's <strong>Coming up</strong> tab shows when each show starts.</p>
+<h3>Can I start the TV year over?</h3>
+<p>Yes. On the channel's <strong>Coming up</strong> tab, open the <strong>Season calendar</strong> and choose <strong>Start the TV year over</strong>. Every show goes back to season 1, where it would be this week.</p>
 
 <h2>Parental controls</h2>
 <h3>I forgot the PIN</h3>
