@@ -9,6 +9,30 @@
         "imageUrl":  "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
         "versions":  [
                          {
+                             "version":  "1.2.1.12",
+                             "changelog":  "Fixes for the setup page\u0027s video preview: sound for shows browsers can\u0027t play directly, full picture quality, and no stuck Watch button.",
+                             "targetAbi":  "12.0.0.0",
+                             "sourceUrl":  "https://phosphorplugin.github.io/phosphor/phosphor_1.2.1.12.zip",
+                             "checksum":  "12fe0671e60677a1583438e95527501d",
+                             "timestamp":  "2026-12-02T22:50:51.0000000Z"
+                         },
+                         {
+                             "version":  "1.2.1.11",
+                             "changelog":  "Fixes for the setup page\u0027s video preview: sound for shows browsers can\u0027t play directly, full picture quality, and no stuck Watch button.",
+                             "targetAbi":  "10.11.0.0",
+                             "sourceUrl":  "https://phosphorplugin.github.io/phosphor/phosphor_1.2.1.11.zip",
+                             "checksum":  "70c00fab71a9e51b2dd0610e2ac89069",
+                             "timestamp":  "2026-12-02T22:50:51.0000000Z"
+                         },
+                         {
+                             "version":  "1.2.1.10",
+                             "changelog":  "Fixes for the setup page\u0027s video preview: sound for shows browsers can\u0027t play directly, full picture quality, and no stuck Watch button.",
+                             "targetAbi":  "10.10.0.0",
+                             "sourceUrl":  "https://phosphorplugin.github.io/phosphor/phosphor_1.2.1.10.zip",
+                             "checksum":  "bc6462cc7a3e8bfca99c724e7411aea2",
+                             "timestamp":  "2026-12-02T22:50:51.0000000Z"
+                         },
+                         {
                              "version":  "1.2.0.12",
                              "changelog":  "First release.",
                              "targetAbi":  "12.0.0.0",
