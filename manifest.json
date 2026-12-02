@@ -6,7 +6,7 @@
     "overview": "Live TV channels from your library",
     "owner": "PhosphorPlugin",
     "category": "Live TV",
-    "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=2",
+    "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
     "versions": [
       {
         "version": "1.2.0.12",
