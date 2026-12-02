@@ -9,11 +9,11 @@
     "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png",
     "versions": [
       {
-        "version": "1.2.0.10",
+        "version": "1.2.0.12",
         "changelog": "First release.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.10.zip",
-        "checksum": "6b06136dc7c7aadf485bdefa943768c1",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.12.zip",
+        "checksum": "db52e366903c15821c66806579ffc130",
         "timestamp": "2026-12-02T19:22:43.0000000Z"
       },
       {
@@ -25,11 +25,11 @@
         "timestamp": "2026-12-02T19:22:43.0000000Z"
       },
       {
-        "version": "1.2.0.12",
+        "version": "1.2.0.10",
         "changelog": "First release.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.12.zip",
-        "checksum": "db52e366903c15821c66806579ffc130",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.10.zip",
+        "checksum": "6b06136dc7c7aadf485bdefa943768c1",
         "timestamp": "2026-12-02T19:22:43.0000000Z"
       }
     ]
