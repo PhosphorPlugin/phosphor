@@ -1,37 +1,37 @@
 [
-  {
-    "guid": "84b075dd-67c3-4741-bb9a-e1a5ba21ad49",
-    "name": "Phosphor",
-    "description": "Turns your Jellyfin library into live TV channels with a classic program guide, commercial breaks, station IDs, a local weather channel and music stations. Pairs with the Phosphor Roku app.",
-    "overview": "Live TV channels from your library",
-    "owner": "PhosphorPlugin",
-    "category": "Live TV",
-    "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
-    "versions": [
-      {
-        "version": "1.2.0.12",
-        "changelog": "First release.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.12.zip",
-        "checksum": "db52e366903c15821c66806579ffc130",
-        "timestamp": "2026-12-02T19:22:43.0000000Z"
-      },
-      {
-        "version": "1.2.0.11",
-        "changelog": "First release.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.11.zip",
-        "checksum": "f46e5220ac5a07b7c99dbdbda64b7721",
-        "timestamp": "2026-12-02T19:22:43.0000000Z"
-      },
-      {
-        "version": "1.2.0.10",
-        "changelog": "First release.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.10.zip",
-        "checksum": "6b06136dc7c7aadf485bdefa943768c1",
-        "timestamp": "2026-12-02T19:22:43.0000000Z"
-      }
-    ]
-  }
+    {
+        "guid":  "84b075dd-67c3-4741-bb9a-e1a5ba21ad49",
+        "name":  "Phosphor",
+        "description":  "Turns your Jellyfin library into live TV channels with a classic program guide, commercial breaks, station IDs, a local weather channel and music stations. Pairs with the Phosphor Roku app.",
+        "overview":  "Live TV channels from your library",
+        "owner":  "PhosphorPlugin",
+        "category":  "Live TV",
+        "imageUrl":  "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
+        "versions":  [
+                         {
+                             "version":  "1.2.0.12",
+                             "changelog":  "First release.",
+                             "targetAbi":  "12.0.0.0",
+                             "sourceUrl":  "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.12.zip",
+                             "checksum":  "0518fdc63ba16746cea6d3b5fe09dab3",
+                             "timestamp":  "2026-12-02T21:50:58.0000000Z"
+                         },
+                         {
+                             "version":  "1.2.0.11",
+                             "changelog":  "First release.",
+                             "targetAbi":  "10.11.0.0",
+                             "sourceUrl":  "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.11.zip",
+                             "checksum":  "80eb561567fec7162e3da6a62a80b409",
+                             "timestamp":  "2026-12-02T21:50:58.0000000Z"
+                         },
+                         {
+                             "version":  "1.2.0.10",
+                             "changelog":  "First release.",
+                             "targetAbi":  "10.10.0.0",
+                             "sourceUrl":  "https://phosphorplugin.github.io/phosphor/phosphor_1.2.0.10.zip",
+                             "checksum":  "c1de95f586f73c1b2359b87ff8094ee6",
+                             "timestamp":  "2026-12-02T21:50:58.0000000Z"
+                         }
+                     ]
+    }
 ]
