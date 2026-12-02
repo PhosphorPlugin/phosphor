@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Download Phosphor</title><link rel="stylesheet" href="style.css?v=4"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Download Phosphor</title><link rel="stylesheet" href="style.css?v=4"><style>.card.repo{display:flex;gap:8px;align-items:center}.card.repo input{flex:1;min-width:0;font:13px "Courier New",monospace;padding:5px 7px;border:1px solid #7f9db9;border-radius:3px;background:#fff;color:#123}.card.repo .btn{cursor:pointer}</style>
+</head><body>
 <div class="page">
   <div class="mast">
     <a href="./"><img src="logo_web.png" alt="Phosphor"></a>
@@ -7,7 +8,7 @@
     <div class="jumpto"><label for="jumpsel">Jump to:</label><select id="jumpsel"><option value="features.html">Features</option><option value="download.html">Download</option><option value="support.html">Support</option><option value="privacy.html">Privacy policy</option><option value="terms.html">Terms of use</option></select><button class="go" type="button" onclick="location.href=document.getElementById('jumpsel').value">GO</button></div>
   </div>
   <div class="tabs"><a href="./">Home</a><a href="features.html">Features</a><a class="on" href="download.html">Download</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
-  <div class="sub"><a href="./">Welcome</a><span>|</span><a href="./#how">How It Works</a><span>|</span><a href="features.html">Take the Tour</a><span>|</span><a href="support.html">FAQ</a><span class="date">For Roku and Jellyfin &middot; Coming soon</span></div>
+  <div class="sub"><a href="./">Welcome</a><span>|</span><a href="./#how">How It Works</a><span>|</span><a href="features.html">Take the Tour</a><span>|</span><a href="support.html">FAQ</a><span class="date">For Roku and Jellyfin &middot; Plugin out now</span></div>
   <div class="cols inner">
     <div>
       <div class="navbox"><div class="hd navy">Get Phosphor</div><ul><li><a href="download.html#roku">Roku app</a></li><li><a href="download.html#plugin">Jellyfin plugin</a></li><li><a href="support.html">Getting help</a></li></ul></div>
@@ -19,12 +20,26 @@
 
 <h1>Download</h1>
 <p class="meta">Phosphor comes in two parts: a plugin for your Jellyfin server, and an app for your Roku. You need both.</p>
-<div class="card"><p style="margin:0"><strong>Phosphor isn't out yet.</strong> It's in its last round of testing. This page will have the links on release day.</p></div>
+<div class="card"><p style="margin:0"><strong>The Jellyfin plugin is out now.</strong> The Roku app is waiting on Roku's approval, and this page will have its link as soon as it's in the Streaming Store.</p></div>
 
 <h2 id="plugin">1. The Jellyfin plugin</h2>
-<p>For <strong>Jellyfin 10.11 or later</strong>. You'll install it from the <strong>Plugins</strong> page in Jellyfin's dashboard, and Jellyfin will tell you when there's an update.</p>
-<p><span class="btn" style="opacity:.55;cursor:default">Coming soon</span></p>
-<p>Once it's installed, restart Jellyfin. <strong>Phosphor</strong> then shows up in the dashboard menu. That's where you build your channels.</p>
+<p>For <strong>Jellyfin 10.10 or later</strong>, including 12. You install it from Jellyfin's own plugin catalog, and Jellyfin tells you when there's an update. First, add Phosphor's repository address:</p>
+<div class="card repo"><input type="text" id="repoUrl" readonly value="https://phosphorplugin.github.io/phosphor/manifest.json" aria-label="Phosphor repository address" onclick="this.select()"><button type="button" class="btn" id="repoCopy">Copy</button></div>
+<ol class="step-note">
+<li>In Jellyfin, open the <strong>Dashboard</strong> and go to <strong>Plugins</strong>, then <strong>Repositories</strong>.</li>
+<li>Add a repository. Name it <strong>Phosphor</strong> and paste the address above.</li>
+<li>Go to the plugin <strong>Catalog</strong>, find <strong>Phosphor</strong> (under Live TV) and choose <strong>Install</strong>.</li>
+<li>Restart Jellyfin. <strong>Phosphor</strong> then shows up in the dashboard menu. That's where you build your channels.</li>
+</ol>
+<script>
+document.getElementById('repoCopy').addEventListener('click', function () {
+  var box = document.getElementById('repoUrl'), btn = this;
+  box.select();
+  var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1800); };
+  if (navigator.clipboard) { navigator.clipboard.writeText(box.value).then(done, function () { document.execCommand('copy'); done(); }); }
+  else { document.execCommand('copy'); done(); }
+});
+</script>
 
 <h2 id="roku">2. The Roku app</h2>
 <p>Free, from the <strong>Roku Streaming Store</strong>.</p>
