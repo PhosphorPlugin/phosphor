@@ -45,7 +45,7 @@ a{color:#1458a8;text-decoration:none}a:hover{text-decoration:underline;color:#e0
 .bul{margin:0;padding:0;list-style:none;flex:1}
 .bul li{font-weight:bold;padding:1px 0 1px 12px;position:relative;font-size:11.5px}
 .bul li::before{content:"";position:absolute;left:0;top:6px;width:5px;height:5px;background:#ea7a10}
-.bul li.red{color:#d0560a}
+.bul li.red{color:#ad4300}
 .dl{display:block;text-align:center;text-decoration:none!important;color:#fff;background:linear-gradient(#ffb260,#ef7f12 55%,#d86a05);
   border:1px solid #a9520a;border-radius:6px;padding:7px 18px 8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 2px 0 #a9520a}
 .dl b{display:block;font:bold 20px/1 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.02em}
@@ -65,8 +65,8 @@ a{color:#1458a8;text-decoration:none}a:hover{text-decoration:underline;color:#e0
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .news .item{padding:6px 0;border-bottom:1px dotted #b9c6d4}
 .news .item:last-child{border:0}
-.news time{display:block;font-size:10.5px;color:#888}
-.news b{color:#d0560a}
+.news time{display:block;font-size:10.5px;color:#5e6670}
+.news b{color:#ad4300}
 .chk{margin:0;padding:0 0 0 16px}.chk li{margin:2px 0}
 
 /* right column */
@@ -112,7 +112,7 @@ a{color:#1458a8;text-decoration:none}a:hover{text-decoration:underline;color:#e0
 .content ul,.content ol{padding-left:20px}
 .content .card{border:1px solid #d3dbe4;background:#f5f7fa;padding:8px 10px;margin:10px 0}
 .content .btn{display:inline-block;font:bold 12px Verdana,sans-serif;color:#fff;background:linear-gradient(#ffb260,#ef7f12 55%,#d86a05);border:1px solid #a9520a;border-radius:5px;padding:5px 14px}
-.eyebrow{font:bold 10px Verdana,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d0560a}
+.eyebrow{font:bold 10px Verdana,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ad4300}
 .top .eyebrow{display:none}
 .top{border:1px solid #b9c6d4;border-radius:8px;padding:12px 14px;background:linear-gradient(#fff 60%,#eef3f8);margin-bottom:6px}
 .top h1{margin-bottom:6px}
@@ -143,3 +143,9 @@ section.sect>h2{margin:0 -10px 10px;padding:4px 8px;font:bold 12px Verdana,sans-
 .newtag{display:inline-block;margin-left:6px;padding:0 5px;border-radius:2px;background:#ff982e;color:#061a2e;font:bold 9px/14px Verdana,sans-serif;vertical-align:1px}
 section.sect>ul.c{margin:10px 0 0;padding-left:20px}
 section.sect>ul.c li{margin:3px 0}
+
+/* Accessibility: links inside sentences are underlined, so they don't rely on colour alone */
+p a,.step-note a,.content li a,.box .in a{text-decoration:underline}
+.content .btn,.dl{text-decoration:none!important}
+.content h3 .when{font-weight:normal;color:#667}
+.content h3{margin-top:12px}

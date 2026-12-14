@@ -1,27 +1,47 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Phosphor Support</title><link rel="stylesheet" href="style.css?v=4"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><title>Phosphor Support</title><link rel="stylesheet" href="style.css?v=5"></head><body>
 <div class="page">
-  <div class="mast">
+  <div class="mast" role="banner">
     <a href="./"><img src="logo_web.png" alt="Phosphor"></a>
     <span class="tag">Your library, on the air.</span>
     <div class="util"><a href="support.html">Help</a> &nbsp;|&nbsp; <a href="mailto:phosphorplugin@proton.me">Contact us</a></div>
-    <div class="jumpto"><label for="jumpsel">Jump to:</label><select id="jumpsel"><option value="features.html">Features</option><option value="download.html">Download</option><option value="support.html">Support</option><option value="privacy.html">Privacy policy</option><option value="terms.html">Terms of use</option></select><button class="go" type="button" onclick="location.href=document.getElementById('jumpsel').value">GO</button></div>
+    <div class="jumpto"><label for="jumpsel">Jump to:</label><select id="jumpsel"><option value="features.html">Features</option><option value="news.html">News</option><option value="download.html">Download</option><option value="support.html">Support</option><option value="privacy.html">Privacy policy</option><option value="terms.html">Terms of use</option></select><button class="go" type="button" onclick="location.href=document.getElementById('jumpsel').value">GO</button></div>
   </div>
-  <div class="tabs"><a href="./">Home</a><a href="features.html">Features</a><a href="download.html">Download</a><a class="on" href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
-  <div class="sub"><a href="./">Welcome</a><span>|</span><a href="./#how">How It Works</a><span>|</span><a href="features.html">Take the Tour</a><span>|</span><a href="support.html">FAQ</a><span class="date">For Roku and Jellyfin &middot; Plugin out now</span></div>
+  <div class="tabs" role="navigation" aria-label="Main"><a href="./">Home</a><a href="features.html">Features</a><a href="news.html">News</a><a href="download.html">Download</a><a class="on" href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+  <div class="sub" role="navigation" aria-label="Sections"><a href="./">Welcome</a><span>|</span><a href="./#how">How It Works</a><span>|</span><a href="features.html">Take the Tour</a><span>|</span><a href="support.html">FAQ</a><span class="date">For Roku and Jellyfin &middot; Out now</span></div>
   <div class="cols inner">
-    <div>
+    <div role="navigation" aria-label="Site">
       <div class="navbox"><div class="hd navy">Get Phosphor</div><ul><li><a href="download.html#roku">Roku app</a></li><li><a href="download.html#plugin">Jellyfin plugin</a></li><li class="here"><a href="support.html">Getting help</a></li></ul></div>
       <div class="navbox"><div class="hd">On the TV</div><ul><li><a href="features.html#guide">Program guide</a></li><li><a href="features.html#channels">Channels</a></li><li><a href="features.html#nights">Shows like they aired</a></li><li><a href="features.html#breaks">Commercial breaks</a></li><li><a href="features.html#promos">Promos</a></li><li><a href="features.html#onscreen">On screen</a></li><li><a href="features.html#weather">Weather channel</a></li><li><a href="features.html#music">Music stations</a></li></ul></div>
       <div class="navbox"><div class="hd">Setting up</div><ul><li><a href="features.html#setup">The setup page</a></li><li><a href="features.html#build">Build a channel</a></li><li><a href="features.html#home">Around the house</a></li></ul></div>
-      <div class="navbox"><div class="hd">Help</div><ul><li class="here"><a href="support.html">Common questions</a></li><li><a href="mailto:phosphorplugin@proton.me">Contact us</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
+      <div class="navbox"><div class="hd">Help</div><ul><li class="here"><a href="support.html">Common questions</a></li><li><a href="news.html">News &amp; coming up</a></li><li><a href="mailto:phosphorplugin@proton.me">Contact us</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
     </div>
-    <div class="content">
+    <div class="content" role="main" id="main">
 
 <h1>Support</h1>
 <p class="meta">Answers to common questions about the Phosphor Roku app and plugin</p>
 <div class="card"><p style="margin:0">Still stuck? Email <a href="mailto:phosphorplugin@proton.me"><strong>phosphorplugin@proton.me</strong></a>. Tell us what happened, what you expected, and which channel you were on. We usually reply within a few days.</p></div>
 
 <h2>Getting started</h2>
+<h3>Why isn't Phosphor in the Roku Streaming Store?</h3>
+<p>Phosphor was submitted to the Roku Streaming Store and passed Roku's code checks, but Roku currently doesn't accept new apps built around your own media server. Installing it yourself takes about two minutes, using the Roku's developer mode, and the plugin keeps the app up to date. See <a href="download.html#roku">Download</a> for the steps.</p>
+<h3>Is developer mode safe?</h3>
+<p>Yes. It's a standard Roku setting that lets you install one app of your own from your home network. It doesn't change anything else on the Roku, and your Streaming Store apps keep working as usual. You can turn it off again at any time with the same buttons.</p>
+<h3>The setup page doesn't find my Roku</h3>
+<p>Make sure the Roku is switched on and on the same home network as your server. On the Roku, go to <strong>Settings &rsaquo; System &rsaquo; Advanced system settings &rsaquo; Control by mobile apps</strong> and set <strong>Network access</strong> to <strong>Default</strong>. You can also type the Roku's address (shown under <strong>Settings &rsaquo; Network &rsaquo; About</strong>) and press <strong>Add by address</strong>.</p>
+<h3>The setup page says the developer password didn't work</h3>
+<p>It's the password you made up when you turned on developer mode, not your Roku account or Jellyfin password. If you've forgotten it, turn developer mode on again with the same buttons and choose a new one.</p>
+<h3>It says another app is installed on my Roku</h3>
+<p>A Roku holds one app installed with developer mode. Installing Phosphor replaces whatever app was there. Apps from the Streaming Store aren't affected.</p>
+<h3>My Roku isn't getting Phosphor updates</h3>
+<p>Check that <b>Keep up to date</b> is ticked for that Roku on the setup page's <b>Help</b> tab. Updates wait until the Roku is idle on its Home screen, so nobody's interrupted. Some Rokus don't share what they're showing; those update overnight instead.</p>
+<h3>Phosphor disappeared from my Roku</h3>
+<p>Turning developer mode off, or resetting the Roku, removes apps installed from your server. Turn developer mode on again and press <b>Install</b> on the setup page.</p>
+<h3>I have two Phosphor apps on my Roku</h3>
+<p>That happens if you added the store version and also installed from your server. Both work and use the same channels. Remove whichever you don't want: highlight it on the Roku Home screen, press &#10033;, and choose <b>Remove app</b>.</p>
+<h3>Quick Connect says it's turned off</h3>
+<p>Quick Connect has to be on in Jellyfin: open the <b>Dashboard</b>, choose <b>Quick Connect</b> (or <b>General</b> on some versions) and turn it on. Or sign in with your username and password instead.</p>
+<h3>How do I switch to a different server or account?</h3>
+<p>In the guide, press &#10033; and choose <b>Sign out</b>. Then sign in again with the other server or account.</p>
 <h3>The Roku app can't find my server</h3>
 <p>The app looks for Jellyfin servers on your home network by itself. If it doesn't find yours, type your server's address on the sign-in screen, for example <strong>http://192.168.1.20:8096</strong>. The <strong>Help</strong> tab on Phosphor's setup page shows the exact address to use. Your Roku and your server need to be on the same home network.</p>
 <h3>I don't see any channels</h3>
@@ -36,8 +56,18 @@
 <p>Phosphor uses the audio language from your Jellyfin profile. In Jellyfin, go to <strong>Settings &rarr; Playback</strong> and set <strong>Preferred audio language</strong>, for example to English. If a file doesn't have that language, its default track plays.</p>
 <h3>Will Phosphor mark my shows as watched?</h3>
 <p>No. Nothing you see on Phosphor changes your watch history or your "Continue watching" list in Jellyfin.</p>
+<h3>The picture stutters or keeps buffering</h3>
+<p>Usually it's the connection between the Roku and your server, or the server converting a file on the fly. Try a wired connection for the server, turn on hardware acceleration in Jellyfin's <b>Playback</b> settings, or try a show in a common format (H.264 video in an MP4 or MKV file) to compare.</p>
+<h3>The guide shows the wrong time</h3>
+<p>Schedules follow your server's clock. Make sure the server's time and time zone are right, and check the Roku's time zone under <b>Settings &rsaquo; System &rsaquo; Time</b>.</p>
+<h3>My changes don't show up on the TV</h3>
+<p>Press <b>Save</b> on the setup page. Most changes start with the next show; to apply them right away, use <b>Start schedules over</b> on the <b>Help</b> tab.</p>
+<h3>A music station says there's nothing to play</h3>
+<p>The station's genres, decades or artists don't match any songs in your music library. Open the station on the setup page and pick from the lists there, since they only show what your library has. For an artist-of-the-month station, make sure your library has a few artists with enough songs.</p>
 <h3>The weather channel is empty</h3>
-<p>Pick your location on the <strong>Weather</strong> tab of the setup page. Weather works for locations in the United States only.</p>
+<p>Pick your location on the <strong>Weather</strong> tab of the setup page, on the <strong>Forecast</strong> step. Weather works for locations in the United States only.</p>
+<h3>How do I choose the weather channel's music?</h3>
+<p>On the <strong>Weather</strong> tab, go to the <strong>Music</strong> step. Play a whole music library, or choose <strong>Songs I pick</strong> and pick genres, decades and artists, the same way as a music station. Turn on <strong>Shuffle</strong> for a new order every hour.</p>
 
 <h2>Shows on the nights they first aired</h2>
 <h3>A show isn't on its night, or isn't on a network channel</h3>
@@ -55,15 +85,23 @@
 <h3>How do I hide a channel?</h3>
 <p>Turn it off, either on the setup page or from the guide on your TV. A channel that's off stays hidden until you turn it back on.</p>
 
+<h2>The plugin</h2>
+<h3>How do I update the plugin?</h3>
+<p>Jellyfin shows updates under <b>Dashboard &rsaquo; Plugins</b>. Update Phosphor there, then restart Jellyfin. Your channels and settings stay as they are.</p>
+<h3>How do I back up my channels?</h3>
+<p>On the setup page's <b>Help</b> tab, use <b>Export settings</b>. <b>Import settings</b> brings everything back, on this server or a new one. Clip videos aren't in the backup; copy your clips folder separately.</p>
+<h3>How do I uninstall Phosphor?</h3>
+<p>In Jellyfin, go to <b>Dashboard &rsaquo; Plugins</b>, choose <b>Phosphor</b>, then <b>Uninstall</b>, and restart Jellyfin. To remove the TV app, highlight Phosphor on the Roku Home screen, press &#10033; and choose <b>Remove app</b>.</p>
+
     </div>
   </div>
-  <div class="foot">
-    <div class="links"><a href="./">Home</a> | <a href="features.html">Features</a> | <a href="download.html">Download</a> | <a href="support.html">Support</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a> | <a href="mailto:phosphorplugin@proton.me">Contact Us</a></div>
+  <div class="foot" role="contentinfo">
+    <div class="links"><a href="./">Home</a> | <a href="features.html">Features</a> | <a href="news.html">News</a> | <a href="download.html">Download</a> | <a href="support.html">Support</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a> | <a href="mailto:phosphorplugin@proton.me">Contact Us</a></div>
     &copy; 2026 Phosphor. All rights reserved.
     <small>Phosphor doesn't include any shows, movies or music. It plays what's on your own server. Phosphor is an independent project and is not affiliated with Jellyfin or Roku.</small>
     <small>Screenshots use public-domain films and art, plus open movies from the Blender Foundation. Tears of Steel still &copy; Blender Foundation (Michael Williamson), <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Blendertof3.jpg">Wikimedia Commons</a>. All other film images and posters are in the public domain, also from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>.</small>
   </div>
 </div>
-<div class="below">This site is best viewed at 800&times;600 or higher.</div>
+<div class="below" aria-hidden="true">This site is best viewed at 800&times;600 or higher.</div>
 <script src="zoom.js?v=3"></script>
 </body></html>

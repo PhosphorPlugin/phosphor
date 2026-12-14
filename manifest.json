@@ -8,30 +8,30 @@
     "category": "Live TV",
     "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
     "versions": [
-      {
-        "version": "1.2.1.12",
-        "changelog": "Fixes for the setup page's video preview: sound for shows browsers can't play directly, full picture quality, and no stuck Watch button.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.1/phosphor_1.2.1.12.zip",
-        "checksum": "12fe0671e60677a1583438e95527501d",
-        "timestamp": "2026-12-02T22:50:51.0000000Z"
-      },
-      {
-        "version": "1.2.1.11",
-        "changelog": "Fixes for the setup page's video preview: sound for shows browsers can't play directly, full picture quality, and no stuck Watch button.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.1/phosphor_1.2.1.11.zip",
-        "checksum": "70c00fab71a9e51b2dd0610e2ac89069",
-        "timestamp": "2026-12-02T22:50:51.0000000Z"
-      },
-      {
-        "version": "1.2.1.10",
-        "changelog": "Fixes for the setup page's video preview: sound for shows browsers can't play directly, full picture quality, and no stuck Watch button.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.1/phosphor_1.2.1.10.zip",
-        "checksum": "bc6462cc7a3e8bfca99c724e7411aea2",
-        "timestamp": "2026-12-02T22:50:51.0000000Z"
-      }
+    {
+      "version": "1.2.2.12",
+      "changelog": "Pick the weather channel\u0027s music by genre, decade or artist. The weather channel is set up in steps like your other channels. Faster setup page. Install the Roku app from the setup page, with automatic Roku updates. Sharper weather logo in the guide.",
+      "targetAbi": "12.0.0.0",
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.2/phosphor_1.2.2.12.zip",
+      "checksum": "93a88cb01f02de8f6b4aa65fbc17dcef",
+      "timestamp": "2026-12-14T19:25:02.0000000Z"
+    },
+    {
+      "version": "1.2.2.11",
+      "changelog": "Pick the weather channel\u0027s music by genre, decade or artist. The weather channel is set up in steps like your other channels. Faster setup page. Install the Roku app from the setup page, with automatic Roku updates. Sharper weather logo in the guide.",
+      "targetAbi": "10.11.0.0",
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.2/phosphor_1.2.2.11.zip",
+      "checksum": "320a85d5eca6a65ca6a476ca7eb691dd",
+      "timestamp": "2026-12-14T19:25:02.0000000Z"
+    },
+    {
+      "version": "1.2.2.10",
+      "changelog": "Pick the weather channel\u0027s music by genre, decade or artist. The weather channel is set up in steps like your other channels. Faster setup page. Install the Roku app from the setup page, with automatic Roku updates. Sharper weather logo in the guide.",
+      "targetAbi": "10.10.0.0",
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.2/phosphor_1.2.2.10.zip",
+      "checksum": "8df68aacc327b3df868eee83e4dc3df4",
+      "timestamp": "2026-12-14T19:25:02.0000000Z"
+    }
     ]
   }
 ]
