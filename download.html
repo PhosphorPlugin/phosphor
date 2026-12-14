@@ -18,7 +18,7 @@
   <div class="sub" role="navigation" aria-label="Sections"><a href="./">Welcome</a><span>|</span><a href="./#how">How It Works</a><span>|</span><a href="features.html">Take the Tour</a><span>|</span><a href="support.html">FAQ</a><span class="date">For Roku and Jellyfin &middot; Out now</span></div>
   <div class="cols inner">
     <div role="navigation" aria-label="Site">
-      <div class="navbox"><div class="hd navy">Get Phosphor</div><ul><li><a href="download.html#roku">Roku app</a></li><li><a href="download.html#devmode">Developer mode</a></li><li><a href="download.html#plugin">Jellyfin plugin</a></li><li><a href="support.html">Getting help</a></li></ul></div>
+      <div class="navbox"><div class="hd navy">Get Phosphor</div><ul><li><a href="download.html#roku">Roku app</a></li><li><a href="download.html#plugin">Jellyfin plugin</a></li><li><a href="support.html">Getting help</a></li></ul></div>
       <div class="navbox"><div class="hd">On the TV</div><ul><li><a href="features.html#guide">Program guide</a></li><li><a href="features.html#channels">Channels</a></li><li><a href="features.html#nights">Shows like they aired</a></li><li><a href="features.html#breaks">Commercial breaks</a></li><li><a href="features.html#promos">Promos</a></li><li><a href="features.html#onscreen">On screen</a></li><li><a href="features.html#weather">Weather channel</a></li><li><a href="features.html#music">Music stations</a></li></ul></div>
       <div class="navbox"><div class="hd">Setting up</div><ul><li><a href="features.html#setup">The setup page</a></li><li><a href="features.html#build">Build a channel</a></li><li><a href="features.html#home">Around the house</a></li></ul></div>
       <div class="navbox"><div class="hd">Help</div><ul><li><a href="support.html">Common questions</a></li><li><a href="news.html">News &amp; coming up</a></li><li><a href="mailto:phosphorplugin@proton.me">Contact us</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
@@ -27,7 +27,7 @@
 
 <h1>Download</h1>
 <p class="meta">Phosphor comes in two parts: a plugin for your Jellyfin server, and an app for your Roku. You need both.</p>
-<div class="card"><p style="margin:0"><strong>Both parts are out now.</strong> Install the plugin first. It then puts the Roku app on your TV for you, and keeps it up to date.</p></div>
+<div class="card"><p style="margin:0"><strong>Both parts are out now.</strong> Install the plugin on your Jellyfin server, then add the free Phosphor app from the Roku Streaming Store.</p></div>
 
 <h2 id="plugin">1. The Jellyfin plugin</h2>
 <p>For <strong>Jellyfin 10.10 or later</strong>, including 12. You install it from Jellyfin's own plugin catalog, and Jellyfin tells you when there's an update. First, add Phosphor's repository address:</p>
@@ -49,41 +49,8 @@ document.getElementById('repoCopy').addEventListener('click', function () {
 </script>
 
 <h2 id="roku">2. The Roku app</h2>
-<p>Roku's Streaming Store doesn't currently accept apps that connect to your own media server, so Phosphor installs <strong>straight from your Jellyfin server</strong> instead. It's free, takes about two minutes, and you only do it once per Roku.</p>
-
-<h3 id="devmode">Step 1: Turn on developer mode on the Roku</h3>
-<p>With the TV showing the Roku Home screen, press these buttons on the Roku remote, in order:</p>
-<div class="keys" aria-label="Home three times, Up twice, then Right, Left, Right, Left, Right">
-<span class="k home">HOME</span><span class="x">&times;3</span><span class="sep">&rarr;</span>
-<span class="k">&#9650;</span><span class="x">&times;2</span><span class="sep">&rarr;</span>
-<span class="k">&#9654;</span><span class="k">&#9664;</span><span class="k">&#9654;</span><span class="k">&#9664;</span><span class="k">&#9654;</span>
-</div>
-<ol class="step-note">
-<li>The <strong>Developer settings</strong> screen opens. Write down the <strong>address</strong> it shows, like <strong>192.168.1.40</strong>.</li>
-<li>Choose <strong>Enable installer and restart</strong>, then accept the developer agreement.</li>
-<li>Make up a <strong>developer password</strong> and write it down. It's only for installing apps on this Roku. The Roku restarts.</li>
-</ol>
-<p>If the screen doesn't open, go back to the Home screen and try the buttons again a little slower.</p>
-
-<h3>Step 2: Install from the setup page</h3>
-<ol class="step-note">
-<li>On your computer, open Jellyfin's dashboard, choose <strong>Phosphor</strong>, and go to the <strong>Help</strong> tab.</li>
-<li>Under <strong>Put Phosphor on your Roku</strong>, your Roku is listed by name. If it isn't, press <strong>Look again</strong>, or type its address and press <strong>Add by address</strong>.</li>
-<li>Type the developer password and press <strong>Install</strong>. About a minute later, Phosphor opens on the TV.</li>
-<li>Sign in with a Quick Connect code, or your Jellyfin username and password. Phosphor finds your server by itself.</li>
-</ol>
-<p>Leave <strong>Keep up to date</strong> ticked, and each Roku gets the new app whenever you update the plugin. Updates never happen while someone's watching.</p>
-
-<h3>Good to know</h3>
-<ul class="step-note">
-<li><strong>Find it later</strong> in your apps on the Roku Home screen, like any other app.</li>
-<li><strong>One app per Roku</strong> can be installed this way. Installing Phosphor replaces any other app installed with developer mode. Apps from the Streaming Store aren't affected.</li>
-<li><strong>Roku not showing up?</strong> On the Roku, go to <strong>Settings &rsaquo; System &rsaquo; Advanced system settings &rsaquo; Control by mobile apps</strong> and set <strong>Network access</strong> to <strong>Default</strong>. Your Roku and your server need to be on the same home network.</li>
-<li><strong>Turning developer mode off</strong> (same buttons, then <strong>Disable installer</strong>) removes Phosphor from that Roku.</li>
-</ul>
-
-<h3 id="manual">Prefer to install by hand?</h3>
-<p>Every release includes the Roku app as its own zip file (<strong>phosphor-roku_&hellip;.zip</strong>) on <a href="https://github.com/PhosphorPlugin/phosphor/releases/latest">GitHub Releases</a>. With developer mode on, open the Roku's address in a web browser (like <strong>http://192.168.1.40</strong>), sign in with the user name <strong>rokudev</strong> and your developer password, choose <strong>Upload</strong>, pick the zip, and press <strong>Install with zip</strong>. Updates installed this way are up to you.</p>
+<p>Phosphor is coming to the <strong>Roku Streaming Store</strong>, free. It's in Roku's final review now.</p>
+<p>Once it's there, search for <strong>Phosphor</strong> on your Roku and choose <strong>Add app</strong>. Phosphor looks for your Jellyfin server on your home network, and you sign in with your Jellyfin username and password or a Quick Connect code.</p>
 
 <h2>Need help?</h2>
 <p>See <a href="support.html">Support</a>, or email <a href="mailto:phosphorplugin@proton.me">phosphorplugin@proton.me</a>.</p>
