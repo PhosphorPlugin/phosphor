@@ -9,28 +9,28 @@
     "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
     "versions": [
     {
-      "version": "1.2.3.12",
-      "changelog": "Phosphor is now in the Roku Streaming Store.",
+      "version": "1.2.4.12",
+      "changelog": "Fixes missing current conditions on the weather channel. The guide is ready right away after a restart. Simpler Roku card on the Help tab.",
       "targetAbi": "12.0.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.3/phosphor_1.2.3.12.zip",
-      "checksum": "1cbf49fc58cfc98b19c00d2d007b6354",
-      "timestamp": "2026-12-17T03:37:22.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.4/phosphor_1.2.4.12.zip",
+      "checksum": "130fc2cff15d5aa690b08d0034016048",
+      "timestamp": "2026-12-17T04:13:37.0000000Z"
     },
     {
-      "version": "1.2.3.11",
-      "changelog": "Phosphor is now in the Roku Streaming Store.",
+      "version": "1.2.4.11",
+      "changelog": "Fixes missing current conditions on the weather channel. The guide is ready right away after a restart. Simpler Roku card on the Help tab.",
       "targetAbi": "10.11.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.3/phosphor_1.2.3.11.zip",
-      "checksum": "9e786307816781fd0aeab3c16907c7c6",
-      "timestamp": "2026-12-17T03:37:22.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.4/phosphor_1.2.4.11.zip",
+      "checksum": "50d1850662527f602cbf96e47f805664",
+      "timestamp": "2026-12-17T04:13:37.0000000Z"
     },
     {
-      "version": "1.2.3.10",
-      "changelog": "Phosphor is now in the Roku Streaming Store.",
+      "version": "1.2.4.10",
+      "changelog": "Fixes missing current conditions on the weather channel. The guide is ready right away after a restart. Simpler Roku card on the Help tab.",
       "targetAbi": "10.10.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.3/phosphor_1.2.3.10.zip",
-      "checksum": "2bd58bb96e8f8c0a8ce03a080473bc34",
-      "timestamp": "2026-12-17T03:37:22.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.4/phosphor_1.2.4.10.zip",
+      "checksum": "4b95dc6744244b5f91bcd14b35990a07",
+      "timestamp": "2026-12-17T04:13:37.0000000Z"
     }
     ]
   }
