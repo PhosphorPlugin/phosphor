@@ -9,28 +9,28 @@
     "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
     "versions": [
     {
-      "version": "1.2.2.12",
-      "changelog": "Pick the weather channel\u0027s music by genre, decade or artist. The weather channel is set up in steps like your other channels. Faster setup page. Install the Roku app from the setup page, with automatic Roku updates. Sharper weather logo in the guide.",
+      "version": "1.2.3.12",
+      "changelog": "Phosphor is now in the Roku Streaming Store.",
       "targetAbi": "12.0.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.2/phosphor_1.2.2.12.zip",
-      "checksum": "93a88cb01f02de8f6b4aa65fbc17dcef",
-      "timestamp": "2026-12-14T19:25:02.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.3/phosphor_1.2.3.12.zip",
+      "checksum": "1cbf49fc58cfc98b19c00d2d007b6354",
+      "timestamp": "2026-12-17T03:37:22.0000000Z"
     },
     {
-      "version": "1.2.2.11",
-      "changelog": "Pick the weather channel\u0027s music by genre, decade or artist. The weather channel is set up in steps like your other channels. Faster setup page. Install the Roku app from the setup page, with automatic Roku updates. Sharper weather logo in the guide.",
+      "version": "1.2.3.11",
+      "changelog": "Phosphor is now in the Roku Streaming Store.",
       "targetAbi": "10.11.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.2/phosphor_1.2.2.11.zip",
-      "checksum": "320a85d5eca6a65ca6a476ca7eb691dd",
-      "timestamp": "2026-12-14T19:25:02.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.3/phosphor_1.2.3.11.zip",
+      "checksum": "9e786307816781fd0aeab3c16907c7c6",
+      "timestamp": "2026-12-17T03:37:22.0000000Z"
     },
     {
-      "version": "1.2.2.10",
-      "changelog": "Pick the weather channel\u0027s music by genre, decade or artist. The weather channel is set up in steps like your other channels. Faster setup page. Install the Roku app from the setup page, with automatic Roku updates. Sharper weather logo in the guide.",
+      "version": "1.2.3.10",
+      "changelog": "Phosphor is now in the Roku Streaming Store.",
       "targetAbi": "10.10.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.2/phosphor_1.2.2.10.zip",
-      "checksum": "8df68aacc327b3df868eee83e4dc3df4",
-      "timestamp": "2026-12-14T19:25:02.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.3/phosphor_1.2.3.10.zip",
+      "checksum": "2bd58bb96e8f8c0a8ce03a080473bc34",
+      "timestamp": "2026-12-17T03:37:22.0000000Z"
     }
     ]
   }
