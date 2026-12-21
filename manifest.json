@@ -9,28 +9,28 @@
     "imageUrl": "https://phosphorplugin.github.io/phosphor/thumb.png?v=3",
     "versions": [
     {
-      "version": "1.2.4.12",
-      "changelog": "Fixes missing current conditions on the weather channel. The guide is ready right away after a restart. Simpler Roku card on the Help tab.",
+      "version": "1.2.5.12",
+      "changelog": "Holiday commercials: tag commercials with a holiday and give it dates, and they play only around it. Leave out artists or songs from the weather channel\u0027s music. The setup page\u0027s weather preview cycles through every screen.",
       "targetAbi": "12.0.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.4/phosphor_1.2.4.12.zip",
-      "checksum": "130fc2cff15d5aa690b08d0034016048",
-      "timestamp": "2026-12-17T04:13:37.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.5/phosphor_1.2.5.12.zip",
+      "checksum": "36f80460e2689119b1fbc7fff636674a",
+      "timestamp": "2026-12-21T23:30:44.0000000Z"
     },
     {
-      "version": "1.2.4.11",
-      "changelog": "Fixes missing current conditions on the weather channel. The guide is ready right away after a restart. Simpler Roku card on the Help tab.",
+      "version": "1.2.5.11",
+      "changelog": "Holiday commercials: tag commercials with a holiday and give it dates, and they play only around it. Leave out artists or songs from the weather channel\u0027s music. The setup page\u0027s weather preview cycles through every screen.",
       "targetAbi": "10.11.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.4/phosphor_1.2.4.11.zip",
-      "checksum": "50d1850662527f602cbf96e47f805664",
-      "timestamp": "2026-12-17T04:13:37.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.5/phosphor_1.2.5.11.zip",
+      "checksum": "45bad944a387dcd0c0054e5f23b08469",
+      "timestamp": "2026-12-21T23:30:44.0000000Z"
     },
     {
-      "version": "1.2.4.10",
-      "changelog": "Fixes missing current conditions on the weather channel. The guide is ready right away after a restart. Simpler Roku card on the Help tab.",
+      "version": "1.2.5.10",
+      "changelog": "Holiday commercials: tag commercials with a holiday and give it dates, and they play only around it. Leave out artists or songs from the weather channel\u0027s music. The setup page\u0027s weather preview cycles through every screen.",
       "targetAbi": "10.10.0.0",
-      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.4/phosphor_1.2.4.10.zip",
-      "checksum": "4b95dc6744244b5f91bcd14b35990a07",
-      "timestamp": "2026-12-17T04:13:37.0000000Z"
+      "sourceUrl": "https://github.com/PhosphorPlugin/phosphor/releases/download/v1.2.5/phosphor_1.2.5.10.zip",
+      "checksum": "faaaa603f4b5c8daca5ca09cc6898689",
+      "timestamp": "2026-12-21T23:30:44.0000000Z"
     }
     ]
   }
